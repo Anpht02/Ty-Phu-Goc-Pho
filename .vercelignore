@@ -1,0 +1,5 @@
+# Keep local secrets and data out of CLI deployments.
+.env
+.data
+dist
+node_modules
